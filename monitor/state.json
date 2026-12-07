@@ -74,31 +74,31 @@
   "dete-permit-types": {
     "hash": "87d918c5e46889300a21cae5de50800045bca7c7b6788ffb690adf0945755b27",
     "chars": 6011,
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "changed": "2026-11-23"
   },
   "ci-minimum-wage": {
     "hash": "25c4d931ad05bf224f474ab12a2e8d6fe0c23019f06384b5bc06c6e544f8e864",
     "chars": 11064,
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "changed": "2026-12-04"
   },
   "ci-pps": {
     "hash": "0f50a13450b84dea68fe8099cfbd5beb377e17ab7098f50a3741005010fecfa3",
     "chars": 12277,
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "changed": "2026-10-12"
   },
   "ecas-112-sms": {
     "hash": "7428c002bb92ce014089a98a605a29f6c097b97078e6321b9c515db0ea8b35eb",
     "chars": 1229,
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "changed": "2026-10-12"
   },
   "ecas-112-sms-faq": {
     "hash": "9bba4f1b9e4737d88fefa3f9798db010bd8fe5d6d15b881bd970c09871dbf676",
     "chars": 3520,
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "changed": "2026-10-12"
   },
   "garda-numbers": {
@@ -110,13 +110,13 @@
   "samaritans": {
     "hash": "6a5302501888d7ba40d097f60e2572c9a3fcb0ee839f34fcc3e479a13b657cd5",
     "chars": 13156,
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "changed": "2026-10-29"
   },
   "tourist-sos": {
     "hash": "be455c2e6bbe277c80239852766f05ac3b02589a8e8698d8f4e5c541e81c819f",
     "chars": 5686,
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "changed": "2026-10-29"
   }
 }
